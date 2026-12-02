@@ -2,7 +2,7 @@
 
 **A reusable CRT code-editor lyric visualizer engine in vanilla JavaScript and CSS, configured for "XXL" by LANY.**
 
-Built by [evyarcvs](https://github.com/evyarcvs) · **Live Demo:** [evyarcvs.github.io/fallingforyou](https://evyarcvs.github.io/fallingforyou/)
+Built by [jobedward](https://github.com/jobedward20220) · **Live Demo:** [jobedward20220.github.io/XXL](https://evyarcvs.github.io/XXL/)
 
 ```text
   xxl.js *   old_photos.ts   memories.css   unsent.md
@@ -12,9 +12,9 @@ Built by [evyarcvs](https://github.com/evyarcvs) · **Live Demo:** [evyarcvs.git
    3  // some things stay longer than expected
    4 > if ( memory.exists ) return remember;█
                       +-----------------------------+
-                      | abc  again           string |
-                      | f    again_again         fn |
-                      | <>   about_you          var |
+                      | abc  XXL             string |
+                      | f    XXL_XXL             fn |
+                      | <>   XXL                var |
                       +-----------------------------+
   --------------------------------------------------------------------
   * 72 bpm   1 unresolved memory   Ln 4, Col 52   xxl.js · ryo-builds
