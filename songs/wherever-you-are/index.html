@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Procedural CRT code-editor lyric visualizer for Wherever You Are by 5 Seconds of Summer.">
+<meta name="author" content="ryo-builds">
+<title>Wherever You Are · lyric code</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/lyric-code.css">
+<style>
+  #term .pink { color: #9edcff; font-weight: 700; text-shadow: 0 0 .6em rgba(100,190,255,.5); }
+  #term .ans  { color: #ffffff; font-weight: 800; text-shadow: 0 0 .5em rgba(255,255,255,.35); }
+</style>
+</head>
+<body>
+<script>
+  // Song configuration. Synced lyrics are looked up from LRCLIB when available.
+  // Add your own audio.mp3 to this folder if you want playback synced to the visualizer.
+  window.SONG = {
+    title: "Wherever You Are", artist: "5 Seconds of Summer",
+    lrclib: { artist: "5 Seconds of Summer", track: "Wherever You Are" },
+    audio: null,
+    shake: 0.65, typos: true,
+    colors: { accent: "#78c8ff", cursor: "#d8f2ff", keys: "75,155,235", glow: "65,165,255" },
+    tabs: ["wherever-you-are.js", "distance.ts", "memories.css", "always.md"],
+    file: "wherever-you-are.js",
+    problems: "0 miles apart",
+    intro: [
+      { at: -3.6, code: [{ c: "cm", s: "/** wherever-you-are.js · 5 seconds of summer */" }] },
+      { at: -2.5, code: [{ c: "kw", s: "const" }, { c: "pu", s: " " }, { c: "key", s: "distance" }, { c: "pu", s: " = " }, { c: "str", s: '"does_not_matter"' }, { c: "pu", s: ";" }] },
+      { at: -1.3, code: [{ c: "cm", s: "// some connections survive the distance" }] },
+    ],
+    kinds: {
+      heart: { words: ["heart", "love", "miss", "forever"], col: "95,185,255", amt: 0.42, bpm: 13, thump: true },
+      sky: { words: ["sky", "stars", "night"], col: "120,190,255", amt: 0.55, bpm: 8, style: "glow" },
+      home: { words: ["home", "here", "there"], col: "175,220,255", amt: 0.45, bpm: 10, style: "glow" },
+      dream: { words: ["dream", "wish", "hope"], col: "170,145,255", amt: 0.38, bpm: 6 },
+      always: { words: ["always", "never"], col: "220,240,255", amt: 0.5, bpm: 16, style: "glow", hearts: 5 }
+    },
+    decoys: ["distance", "always", "somewhere", "anywhere", "home", "heart", "memories", "tonight",
+      "tomorrow", "forever", "promise", "stars", "sky", "dream", "wish", "miss_you", "come_back",
+      "right_here", "far_away", "together", "never", "again", "you", "me"],
+    ending: {
+      mood: "happy", after: 0.4, fadeAt: 12, powerOffAt: 15,
+      script: [
+        { at: 0.0, type: "node wherever-you-are.js", cps: 12, cls: "cmdline", prompt: true },
+        { at: 2.1, print: "? connection status", cls: "cmdline",
+          hit: { amt: 0.2, red: 0.12, col: "90,180,255" }, status: '<span class="good" style="color:#9edcff">connected</span>' },
+        { at: 3.8, type: "> always", cps: 5, cls: "ans" },
+        { at: 6.0, print: "distance: irrelevant", cls: "pink",
+          hit: { amt: 0.3, red: 0.12, col: "90,180,255" }, status: '<span class="good" style="color:#9edcff">signal found</span>', hearts: 14 },
+        { at: 7.8, type: "// wherever you are", cps: 8, cls: "cmt", prompt: true },
+      ],
+    },
+  };
+</script>
+<script src="../../engine/lyric-code.js"></script>
+</body>
+</html>
